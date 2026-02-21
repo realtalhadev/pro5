@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Loading Spinner</title>
+    <style>
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:#111;
+        }
+        .loader{
+            width:70px;
+            height:70px;
+            border:8px solid #444;
+            border-top:8px solid #00f2ff;
+            border-radius:50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin{
+            0%{ transform: rotate(0deg); }
+            100%{ transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="loader"></div>
+
+</body>
+</html>
